@@ -237,6 +237,27 @@ nav a{display:block;padding:.8rem 0}
 #pwtips{color:var(--muted);font-size:.88rem;margin-top:.8rem}
 .tgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
 @media(max-width:900px){.tgrid{grid-template-columns:1fr}}
+
+.frm{margin-top:1.4rem;padding:1.5rem}
+.frm h3{margin-bottom:.8rem}
+.frm label{display:block;font-family:var(--mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:.8rem 0 .3rem}
+.frm input,.frm textarea,.fld{width:100%;background:#060907;border:1px solid var(--line);border-radius:6px;padding:.7rem .9rem;color:var(--text);font-family:var(--font);font-size:1rem;outline:0}
+.frm textarea{min-height:120px;resize:vertical}
+.frm input:focus,.frm textarea:focus,.fld:focus{border-color:var(--g);box-shadow:0 0 14px rgba(0,255,127,.2)}
+.frm .btn{margin-top:1rem;background:transparent}
+.frm small{display:block;color:var(--muted);font-size:.75rem;margin-top:.7rem}
+.reco{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-bottom:1.2rem}
+.rq{padding:1.3rem}.rq p{font-style:italic;color:#c6d6cd}.rq b{display:block;margin-top:.7rem;color:var(--g);font-style:normal}.rq small{color:var(--muted)}
+@media(max-width:720px){.reco{grid-template-columns:1fr}}
+.risk{margin-top:1rem;padding:.8rem 1rem;border-radius:6px;border:1px solid var(--line);font-family:var(--mono);font-size:.85rem}
+.risk ul{margin:.5rem 0 0 1.1rem;color:#c6d6cd;font-family:var(--font);font-size:.9rem}
+.qz .q{font-size:1.05rem;margin:.6rem 0 1rem}
+.qz .op{display:block;width:100%;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:.65rem .9rem;margin-bottom:.5rem;font-size:.95rem;transition:border-color .2s,transform .2s}
+.qz .op:hover:not(:disabled){border-color:var(--g);transform:translateX(4px)}
+.qz .op.ok{border-color:#00ff7f;background:rgba(0,255,127,.12)}
+.qz .op.no{border-color:#ff3d71;background:rgba(255,61,113,.12)}
+.qz .ex{color:var(--muted);font-size:.88rem;margin:.6rem 0}
+.qz .pr{font-family:var(--mono);font-size:.74rem;letter-spacing:.14em;color:var(--c)}
 </style>
 </head><body>
 <div id="prog"></div><canvas id="rain"></canvas>
@@ -311,6 +332,13 @@ steghide extract -sf image.jpg</pre><h4>How it works</h4><p>Check metadata first
 <div class="pwr"><div><small>Length</small><b id="pwl">0</b></div><div><small>Entropy</small><b id="pwe">0 bits</b></div><div><small>Crack time*</small><b id="pwt">-</b></div></div>
 <div id="pwtips"></div>
 <p style="color:var(--muted);font-size:.75rem;margin-top:.8rem">*Rough estimate for a fast offline attack (10 billion guesses/sec). Nothing you type leaves your device. Do not enter your real passwords on any website.</p></div></div>
+</div><div class="tgrid" style="margin-top:16px">
+<div class="rv"><div class="pw bcard"><h3 style="margin-bottom:.8rem">🎣 Phishing link checker</h3>
+<input id="phin" class="fld" type="text" placeholder="Paste a suspicious link (it is not opened)" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="Link to check" style="font-family:var(--mono);font-size:.9rem">
+<button class="btn" id="phgo" type="button" style="margin-top:.8rem">Check link</button>
+<div id="phout" class="risk" style="display:none"></div>
+<p style="color:var(--muted);font-size:.75rem;margin-top:.8rem">Simple rule-based check in your browser. It looks for common red flags and cannot prove a link is safe. When unsure, do not click; type the website address yourself.</p></div></div>
+<div class="rv"><div class="pw bcard qz" id="quiz"><h3 style="margin-bottom:.4rem">🧠 Cyber quiz</h3><div id="qbody"></div></div></div>
 </div></div></section>
 <section class="sec" id="live"><div class="wrap">
 <div class="kick">// Live</div><h2>Daily <span>content</span></h2><p class="lead">Auto-updated every morning at 8:00 AM IST.</p>
@@ -330,7 +358,20 @@ steghide extract -sf image.jpg</pre><h4>How it works</h4><p>Check metadata first
 <div class="chips" style="margin-top:1rem"><span class="chip">CEH</span><span class="chip">WAPT</span><span class="chip">Kali Linux</span><span class="chip">Nmap</span><span class="chip">Burp Suite</span><span class="chip">Metasploit</span><span class="chip">Nessus</span><span class="chip">Wireshark</span><span class="chip">OSINT</span><span class="chip">SIEM</span></div>
 <div class="cta" style="margin-top:1.4rem"><a class="btn" href="Shivaraj_Patil_Resume.pdf" target="_blank" rel="noopener">View resume</a><a class="btn alt" href="Shivaraj_Patil_Resume.pdf" download="Shivaraj_Patil_Resume.pdf" target="_blank" rel="noopener">Download PDF &darr;</a></div>
 </div></div></section>
-<section class="sec alt" id="contact"><div class="wrap"><div class="kick">// Contact</div><h1 class="pt">Let's <span>connect</span></h1><p class="lead">Open to remote, hybrid and relocation within India. Based in Pune / Pimpri-Chinchwad, Maharashtra.</p><div class="cgrid"><a class="cc bcard rv" href="mailto:onehacker243@gmail.com"><span class="em">✉️</span><div><small>Email</small><span class="v">onehacker243@gmail.com</span></div></a><a class="cc bcard rv" href="https://www.linkedin.com/in/shivaraj-patil-9795aa2a6" target="_blank" rel="noopener"><span class="em">💼</span><div><small>LinkedIn</small><span class="v">shivaraj-patil-9795aa2a6</span></div></a><a class="cc bcard rv" href="https://github.com/shivarajp24" target="_blank" rel="noopener"><span class="em">🐙</span><div><small>GitHub</small><span class="v">shivarajp24</span></div></a><a class="cc bcard rv" href="https://tryhackme.com/p/Shiva2408" target="_blank" rel="noopener"><span class="em">🎯</span><div><small>TryHackMe</small><span class="v">Shiva2408</span></div></a><a class="cc bcard rv" href="https://www.instagram.com/shiva_patil_3103" target="_blank" rel="noopener"><span class="em">📸</span><div><small>Instagram</small><span class="v">@shiva_patil_3103</span></div></a></div></div></section>
+<section class="sec" id="reco"><div class="wrap">
+<div class="kick">// Recommendations</div><h1 class="pt">What <span>people say</span></h1>
+<p class="lead">Feedback from trainers, mentors and colleagues.</p>
+<div class="reco" id="recoList"></div>
+<div class="bcard rv" style="padding:1.5rem"><h3>Worked with me?</h3><p style="color:var(--muted);margin:.4rem 0 1rem">I would be grateful for a short recommendation on LinkedIn. It will be added here too.</p>
+<a class="btn" href="https://www.linkedin.com/in/shivaraj-patil-9795aa2a6/" target="_blank" rel="noopener">View LinkedIn profile</a></div>
+</div></section>
+<section class="sec alt" id="contact"><div class="wrap"><div class="kick">// Contact</div><h1 class="pt">Let's <span>connect</span></h1><p class="lead">Open to remote, hybrid and relocation within India. Based in Pune / Pimpri-Chinchwad, Maharashtra.</p><div class="cgrid"><a class="cc bcard rv" href="mailto:onehacker243@gmail.com"><span class="em">✉️</span><div><small>Email</small><span class="v">onehacker243@gmail.com</span></div></a><a class="cc bcard rv" href="https://www.linkedin.com/in/shivaraj-patil-9795aa2a6" target="_blank" rel="noopener"><span class="em">💼</span><div><small>LinkedIn</small><span class="v">shivaraj-patil-9795aa2a6</span></div></a><a class="cc bcard rv" href="https://github.com/shivarajp24" target="_blank" rel="noopener"><span class="em">🐙</span><div><small>GitHub</small><span class="v">shivarajp24</span></div></a><a class="cc bcard rv" href="https://tryhackme.com/p/Shiva2408" target="_blank" rel="noopener"><span class="em">🎯</span><div><small>TryHackMe</small><span class="v">Shiva2408</span></div></a><a class="cc bcard rv" href="https://www.instagram.com/shiva_patil_3103" target="_blank" rel="noopener"><span class="em">📸</span><div><small>Instagram</small><span class="v">@shiva_patil_3103</span></div></a></div><form class="frm bcard rv" id="cform" autocomplete="on"><h3>✉️ Send me a message</h3>
+<label for="cn">Your name</label><input id="cn" name="name" type="text" required maxlength="80">
+<label for="ce">Your email</label><input id="ce" name="email" type="email" required maxlength="120">
+<label for="cs">Subject</label><input id="cs" name="subject" type="text" maxlength="120" value="Opportunity / Question">
+<label for="cm">Message</label><textarea id="cm" name="message" required maxlength="1500"></textarea>
+<button class="btn" type="submit">Send message &rarr;</button>
+<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none"><div id="cstat" role="status" style="font-family:var(--mono);font-size:.85rem;margin-top:.8rem"></div><small>Your message is sent straight to my inbox.</small></form></div></section>
 </main>
 <footer><div><a href="https://www.linkedin.com/in/shivaraj-patil-9795aa2a6" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/shivarajp24" target="_blank" rel="noopener">GitHub</a><a href="https://tryhackme.com/p/Shiva2408" target="_blank" rel="noopener">TryHackMe</a><a href="https://www.instagram.com/shiva_patil_3103" target="_blank" rel="noopener">Instagram</a></div>
 <div style="margin-top:.8rem">&copy; 2026 Shivaraj Patil · shivarajp24.github.io</div></footer>
@@ -510,6 +551,84 @@ window.__ok=1;
    document.getElementById('pwtips').textContent=t.join(' ');
   });
  }
+})();
+</script>
+
+<script>
+(function(){
+ /* recommendations: add real ones here, e.g. {n:'Name',r:'Role, Company',t:'Quote'} */
+ var RECO=[];
+ var rl=document.getElementById('recoList');
+ if(rl){ if(!RECO.length){rl.style.display='none'} else RECO.forEach(function(x){var d=document.createElement('div');d.className='rq bcard rv in';var p=document.createElement('p');p.textContent='“'+x.t+'”';var b=document.createElement('b');b.textContent=x.n;var sm=document.createElement('small');sm.textContent=x.r;d.appendChild(p);d.appendChild(b);d.appendChild(sm);rl.appendChild(d)}) }
+ /* contact form: Web3Forms if key is set, otherwise mailto */
+ var W3F_KEY='';
+ var cf=document.getElementById('cform');
+ if(cf){var st=document.getElementById('cstat');
+  cf.addEventListener('submit',function(e){e.preventDefault();
+   var n=cf.name.value.trim(),em=cf.email.value.trim(),sj=cf.subject.value.trim()||'Website message',m=cf.message.value.trim();
+   if(cf.botcheck&&cf.botcheck.checked)return;
+   if(!W3F_KEY){location.href='mailto:onehacker243@gmail.com?subject='+encodeURIComponent(sj)+'&body='+encodeURIComponent(m+'\n\n--\n'+n+'\n'+em);return}
+   var btn=cf.querySelector('button[type=submit]');btn.disabled=true;st.style.color='#8aa196';st.textContent='Sending...';
+   fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
+    body:JSON.stringify({access_key:W3F_KEY,name:n,email:em,subject:'[Portfolio] '+sj,message:m,from_name:'Portfolio website'})})
+   .then(function(r){return r.json()}).then(function(j){
+     if(j.success){st.style.color='#00ff7f';st.textContent='Message sent. Thank you, I will reply soon.';cf.reset();cf.subject.value='Opportunity / Question'}
+     else{st.style.color='#ff3d71';st.textContent='Could not send. Please email me directly: onehacker243@gmail.com'}})
+   .catch(function(){st.style.color='#ff3d71';st.textContent='Network error. Please email me directly: onehacker243@gmail.com'})
+   .then(function(){btn.disabled=false})})}
+ /* phishing checker */
+ var go=document.getElementById('phgo'),pin=document.getElementById('phin'),po=document.getElementById('phout');
+ function check(){
+  var raw=pin.value.trim();if(!raw)return;var u,f=[],sc=0;
+  try{u=new URL(/^[a-z][a-z0-9+.-]*:\/\//i.test(raw)?raw:'http://'+raw)}catch(e){po.style.display='block';po.textContent='This does not look like a valid link.';po.style.borderColor='#ff8a3d';return}
+  var h=u.hostname.toLowerCase(),full=u.href.toLowerCase();
+  function add(p,t){sc+=p;f.push(t)}
+  if(u.protocol!=='https:')add(2,'Not using HTTPS.');
+  if(/^\d{1,3}(\.\d{1,3}){3}$/.test(h))add(3,'Uses a raw IP address instead of a domain name.');
+  if(h.indexOf('xn--')!==-1)add(3,'Contains punycode (look-alike characters).');
+  if(raw.indexOf('@')!==-1&&u.username)add(3,'Has an @ sign that hides the real destination.');
+  var parts=h.split('.');if(parts.length>4)add(2,'Too many subdomains ('+parts.length+' parts).');
+  if((h.match(/-/g)||[]).length>2)add(1,'Many hyphens in the domain.');
+  if(/(^|\.)(bit\.ly|tinyurl\.com|t\.co|goo\.gl|is\.gd|cutt\.ly|rb\.gy|shorturl\.at)$/.test(h))add(2,'URL shortener hides the real destination.');
+  if(/\.(zip|mov|top|xyz|tk|ml|ga|cf|gq|click|country|work|support|loan)$/.test(h))add(2,'Uses a TLD often seen in scam sites.');
+  var brands=[['paypal','paypal.com'],['google','google.com'],['microsoft','microsoft.com'],['amazon','amazon.in'],['amazon','amazon.com'],['sbi','sbi.co.in'],['hdfc','hdfcbank.com'],['icici','icicibank.com'],['paytm','paytm.com'],['whatsapp','whatsapp.com'],['instagram','instagram.com'],['facebook','facebook.com'],['netflix','netflix.com'],['apple','apple.com'],['flipkart','flipkart.com']];
+  brands.forEach(function(b){if(h.indexOf(b[0])!==-1&&!(h===b[1]||h.slice(-b[1].length-1)==='.'+b[1])&&!(b[0]==='amazon'&&/(^|\.)amazon\.(in|com)$/.test(h)))add(3,'Mentions "'+b[0]+'" but is not the official '+b[1]+' domain.')});
+  var seen={};f=f.filter(function(x){if(seen[x])return false;seen[x]=1;return true});
+  if(/(login|signin|verify|update|secure|account|confirm|kyc|otp|password|wallet|bonus|prize|free)/.test(full))add(1,'Contains pressure or account keywords (login, verify, kyc, otp...).');
+  if(raw.length>100)add(1,'Very long link.');
+  var lv,col;if(sc>=5){lv='HIGH RISK: likely phishing';col='#ff3d71'}else if(sc>=2){lv='MEDIUM RISK: be careful';col='#ffb347'}else{lv='LOW RISK: no obvious red flags';col='#00ff7f'}
+  po.style.display='block';po.style.borderColor=col;po.textContent='';
+  var t=document.createElement('div');t.style.color=col;t.textContent=lv+' (score '+sc+')';po.appendChild(t);
+  var d=document.createElement('div');d.style.color='#8aa196';d.style.marginTop='.3rem';d.textContent='Domain: '+h;po.appendChild(d);
+  if(f.length){var ul=document.createElement('ul');f.forEach(function(x){var li=document.createElement('li');li.textContent=x;ul.appendChild(li)});po.appendChild(ul)}
+ }
+ if(go){go.addEventListener('click',check);pin.addEventListener('keydown',function(e){if(e.key==='Enter')check()})}
+ /* quiz */
+ var Q=[
+  ['What does "phishing" mean?',['Tricking people into giving data using fake messages or sites','A fishing sport','A type of firewall','Speeding up Wi-Fi'],0,'Phishing uses fake emails, SMS or sites to steal passwords, OTPs or money.'],
+  ['Which is the strongest password?',['password123','Shivaraj2000','Tr!ck-Lamp-River-94-Moon','qwerty'],2,'Long, random and unique passphrases are strongest. Use a password manager.'],
+  ['What does MFA add?',['A second proof of identity besides the password','A faster login','Free antivirus','A VPN'],0,'Even if a password leaks, the attacker still needs the second factor.'],
+  ['Which attack injects malicious SQL through input fields?',['XSS','SQL injection','DDoS','Ransomware'],1,'Parameterised queries stop SQL injection.'],
+  ['What is ransomware?',['Software that encrypts your files and demands payment','A password manager','A speed test tool','A browser extension'],0,'Keep offline backups and patch systems to reduce the damage.'],
+  ['Which port does HTTPS use by default?',['21','80','443','3389'],2,'HTTPS uses TCP port 443; HTTP uses 80.'],
+  ['What should you do with an unexpected "your account is blocked, click here" SMS?',['Click quickly to fix it','Do not click; open the official app or site yourself','Forward it to friends','Reply with your OTP'],1,'Never share OTPs and never trust urgent links.'],
+  ['Which tool is mainly used to scan open ports?',['Nmap','Photoshop','Excel','Notepad'],0,'Nmap discovers hosts, open ports and service versions.']
+ ];
+ var qb=document.getElementById('qbody');
+ if(qb){var qi=0,score=0;
+  function show(){qb.textContent='';
+   if(qi>=Q.length){var r=document.createElement('div');var h=document.createElement('div');h.className='q';h.textContent='Score: '+score+' / '+Q.length;r.appendChild(h);
+    var m=document.createElement('p');m.className='ex';m.textContent=score>=7?'Excellent. You think like a defender.':score>=4?'Good start. Keep learning.':'Keep practising. Try the writeups above.';r.appendChild(m);
+    var b=document.createElement('button');b.className='btn';b.type='button';b.textContent='Play again';b.addEventListener('click',function(){qi=0;score=0;show()});r.appendChild(b);qb.appendChild(r);return}
+   var q=Q[qi];var pr=document.createElement('div');pr.className='pr';pr.textContent='QUESTION '+(qi+1)+' / '+Q.length;qb.appendChild(pr);
+   var qt=document.createElement('div');qt.className='q';qt.textContent=q[0];qb.appendChild(qt);
+   var btns=[];q[1].forEach(function(o,k){var b=document.createElement('button');b.type='button';b.className='op';b.textContent=o;b.addEventListener('click',function(){
+     btns.forEach(function(x){x.disabled=true});
+     if(k===q[2]){b.classList.add('ok');score++}else{b.classList.add('no');btns[q[2]].classList.add('ok')}
+     var ex=document.createElement('div');ex.className='ex';ex.textContent=q[3];qb.appendChild(ex);
+     var nx=document.createElement('button');nx.type='button';nx.className='btn';nx.textContent=qi===Q.length-1?'See score':'Next';nx.addEventListener('click',function(){qi++;show()});qb.appendChild(nx)});
+    btns.push(b);qb.appendChild(b)})}
+  show()}
 })();
 </script>
 </body></html>
