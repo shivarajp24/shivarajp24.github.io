@@ -169,7 +169,7 @@ footer a:hover{color:var(--g)}
 #intro>*:not(canvas){position:relative}
 /* mobile */
 @media(max-width:900px){.grid,.ncards{grid-template-columns:repeat(2,1fr)}.cols{grid-template-columns:1fr;gap:2rem}.stats{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:1020px){
+@media(max-width:1180px){
 nav{position:absolute;top:var(--h);left:0;right:0;background:#080c0a;border-bottom:1px solid var(--line);max-height:0;overflow:hidden;transition:max-height .4s}
 nav.open{max-height:620px}
 nav ul{flex-direction:column;gap:0;padding:.4rem 1.3rem}
@@ -198,23 +198,62 @@ nav a{display:block;padding:.8rem 0}
 .scroll-hint{display:block;margin-top:2.2rem;font-family:var(--mono);font-size:.72rem;letter-spacing:.2em;color:var(--muted);animation:bob 1.8s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(8px);color:var(--g)}}
 
+
+.wu{margin-bottom:14px}
+.wu details{border-radius:10px}
+.wu summary{list-style:none;cursor:pointer;padding:1rem 1.2rem;display:flex;gap:.9rem;align-items:center}
+.wu summary::-webkit-details-marker{display:none}
+.wu .no{font-family:var(--mono);color:var(--g);font-size:.8rem;letter-spacing:.1em}
+.wu .tt{flex:1}
+.wu .tt h3{font-size:1.05rem;line-height:1.3}
+.wu .tt small{font-family:var(--mono);font-size:.7rem;letter-spacing:.12em;color:var(--c);text-transform:uppercase}
+.wu .chev{color:var(--g);transition:transform .3s;font-family:var(--mono)}
+.wu details[open] .chev{transform:rotate(90deg)}
+.wu .wb{padding:0 1.2rem 1.3rem;color:#c6d6cd;font-size:.95rem;animation:pop .4s}
+.wu .wb h4{font-family:var(--mono);font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--c);margin:1rem 0 .3rem}
+.wu pre{background:#060907;border:1px solid var(--line);border-radius:6px;padding:.8rem 1rem;overflow-x:auto;font-family:var(--mono);font-size:.8rem;color:var(--g);line-height:1.6;margin:.4rem 0}
+.wu code{font-family:var(--mono);font-size:.85em;color:var(--g)}
+.note{font-family:var(--mono);font-size:.74rem;color:var(--muted);border-left:2px solid var(--g);padding:.4rem .9rem;margin-bottom:1.4rem}
+.term{overflow:hidden}
+.term .tb{display:flex;gap:7px;align-items:center;padding:.6rem .9rem;border-bottom:1px solid var(--line);background:#0b110e;font-family:var(--mono);font-size:.72rem;color:var(--muted)}
+.term .tb i{width:10px;height:10px;border-radius:50%;display:inline-block}
+#tout{height:280px;overflow-y:auto;padding:.9rem 1rem;font-family:var(--mono);font-size:.82rem;line-height:1.6;color:#cfe2d7;white-space:pre-wrap;word-break:break-word}
+#tout .p{color:var(--g)}#tout .o{color:var(--c)}
+.tin{display:flex;gap:.5rem;align-items:center;border-top:1px solid var(--line);padding:.6rem 1rem;font-family:var(--mono);font-size:.85rem}
+.tin span{color:var(--g);white-space:nowrap}
+.tin input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:var(--text);font:inherit}
+.qk{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.8rem}
+.qk button{background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:.25rem .7rem;font-family:var(--mono);font-size:.74rem;color:var(--g)}
+.qk button:hover{border-color:var(--g)}
+.pw{padding:1.5rem}
+.pw input{width:100%;background:#060907;border:1px solid var(--line);border-radius:6px;padding:.8rem 1rem;color:var(--text);font-family:var(--mono);font-size:1rem;outline:0}
+.pw input:focus{border-color:var(--g);box-shadow:0 0 14px rgba(0,255,127,.2)}
+.meter{height:10px;background:var(--panel);border:1px solid var(--line);border-radius:99px;margin:1rem 0 .6rem;overflow:hidden}
+.meter div{height:100%;width:0;border-radius:99px;transition:width .4s,background .4s}
+.pwr{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:.8rem;font-family:var(--mono)}
+.pwr div{border:1px solid var(--line);border-radius:6px;padding:.6rem;text-align:center}
+.pwr small{display:block;color:var(--muted);font-size:.66rem;letter-spacing:.12em;text-transform:uppercase}
+.pwr b{color:var(--g);font-size:.95rem;word-break:break-word}
+#pwtips{color:var(--muted);font-size:.88rem;margin-top:.8rem}
+.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+@media(max-width:900px){.tgrid{grid-template-columns:1fr}}
 </style>
 </head><body>
 <div id="prog"></div><canvas id="rain"></canvas>
 <header><a class="brand" href="#home"><b>shiva</b>@security:~$</a>
 <button class="mbtn" id="mbtn" type="button" aria-expanded="false" aria-controls="nav">MENU</button>
-<nav id="nav" aria-label="Main"><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#certs">Certs</a></li><li><a href="#journey">Journey</a></li><li><a href="#live">Daily</a></li><li><a href="#contact">Contact</a></li></ul></nav></header>
+<nav id="nav" aria-label="Main"><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#certs">Certs</a></li><li><a href="#journey">Journey</a></li><li><a href="#writeups">Writeups</a></li><li><a href="#tools">Tools</a></li><li><a href="#live">Daily</a></li><li><a href="#resume">Resume</a></li><li><a href="#contact">Contact</a></li></ul></nav></header>
 <main>
 <section class="hero" id="home"><div class="wrap">
 <div class="tag"><i></i>OPEN TO OPPORTUNITIES</div>
 <h1 class="glitch" data-t="Shivaraj Patil">Shivaraj <span>Patil</span></h1>
 <div class="type" id="type" aria-label="Ethical hacker"></div>
 <p class="d">Aspiring cyber security analyst from Pune, India. I break things (legally), learn how they fail and write about it. Looking for an internship or entry-level role in VAPT, SOC or blue team.</p>
-<div class="cta"><a class="btn" href="#projects">View projects &rarr;</a><a class="btn alt" href="#contact">Contact me</a></div>
+<div class="cta"><a class="btn" href="#projects">View projects &rarr;</a><a class="btn alt" href="#resume">Resume</a><a class="btn alt" href="#contact">Contact me</a></div>
 <div class="stats">
 <div class="stat bcard rv"><b data-n="77" data-s="%">0</b><span>CEH score</span></div>
 <div class="stat bcard rv"><b data-n="6" data-s="+">0</b><span>Certificates</span></div>
-<div class="stat bcard rv"><b data-n="4" data-s="">0</b><span>Projects</span></div>
+<div class="stat bcard rv"><b data-n="5" data-s="">0</b><span>Projects</span></div>
 <div class="stat bcard rv"><b data-n="365" data-s="">0</b><span>Daily posts / yr</span></div>
 </div></div></section>
 <section class="sec" id="about"><div class="wrap">
@@ -233,13 +272,65 @@ nav a{display:block;padding:.8rem 0}
 <div class="gt">Tools</div><div class="chips"><span class="chip">Kali Linux</span><span class="chip">Nmap</span><span class="chip">Burp Suite</span><span class="chip">Metasploit</span><span class="chip">SQLmap</span><span class="chip">Wireshark</span><span class="chip">Hashcat</span><span class="chip">John the Ripper</span><span class="chip">Aircrack-ng</span></div>
 <div class="gt">Data &amp; cloud</div><div class="chips"><span class="chip">SQL</span><span class="chip">Databricks</span><span class="chip">Business Intelligence</span><span class="chip">Data Visualization</span><span class="chip">AWS basics</span></div>
 <div class="gt">Automation</div><div class="chips"><span class="chip">Python</span><span class="chip">GitHub Actions</span><span class="chip">HTML & CSS</span><span class="chip">JavaScript</span><span class="chip">Git</span></div>
-</div></section><section class="sec" id="projects"><div class="wrap"><div class="kick">// Projects</div><h1 class="pt">My <span>projects</span></h1><p class="lead">Click a tile for details.</p><div class="grid" id="projectGrid"></div></div></section><section class="sec alt" id="certs"><div class="wrap"><div class="kick">// Credentials</div><h1 class="pt">Certifications &amp; <span>training</span></h1><p class="lead">Formal training in offensive and defensive security. Click a tile for details.</p><div class="grid" id="certGrid"></div></div></section><section class="sec" id="journey"><div class="wrap"><div class="kick">// Journey</div><h1 class="pt">Experience &amp; <span>education</span></h1><p class="lead">Where I have worked and learned.</p><div class="cols"><div><div class="gt" style="margin-top:0">Experience</div><div class="tlw"><div class="tl bcard rv"><span class="dot"></span><div class="dt">Dec 2024 – Present</div><h3>Regulator Department</h3><div class="o">Valeo · Pune</div><p>Production and quality work in a regulated industrial environment: compliance, accountability and structured processes.</p></div><div class="tl bcard rv"><span class="dot"></span><div class="dt">Pune</div><h3>Production Development</h3><div class="o">Amphenol SOCAPEX · Pune</div><p>Manufacturing processes, product development and technical problem solving.</p></div><div class="tl bcard rv"><span class="dot"></span><div class="dt">Jan 2024 – Present</div><h3>Learning Specialist</h3><div class="o">TryHackMe · Remote</div><p>Guided labs and learning paths in ethical hacking, penetration testing and defensive security.</p></div></div></div><div><div class="gt" style="margin-top:0">Education</div><div class="tlw"><div class="tl bcard rv"><span class="dot"></span><div class="dt">Dec 2025 – Mar 2026</div><h3>Web Application Penetration Testing</h3><div class="o">ASD Academy, Kota</div><p>OWASP Top 10, manual and automated testing, professional reporting.</p></div><div class="tl bcard rv"><span class="dot"></span><div class="dt">Jul 2025 – Nov 2025</div><h3>Certified Ethical Hacker (CEH) program</h3><div class="o">ASD Academy, Kota</div><p>Core security concepts, ethical hacking methodology, network security and hands-on testing.</p></div><div class="tl bcard rv"><span class="dot"></span><div class="dt">Jun 2019 – Jul 2022</div><h3>Diploma, Electrical &amp; Electronics Engineering</h3><div class="o">Sant Gajanan Maharaj Rural Polytechnic, Mahagoan</div><p>Foundation in electronics, circuits and electrical systems.</p></div></div></div></div></div></section><section class="sec" id="live"><div class="wrap">
+</div></section><section class="sec" id="projects"><div class="wrap"><div class="kick">// Projects</div><h1 class="pt">My <span>projects</span></h1><p class="lead">Click a tile for details.</p><div class="grid" id="projectGrid"></div></div></section><section class="sec alt" id="certs"><div class="wrap"><div class="kick">// Credentials</div><h1 class="pt">Certifications &amp; <span>training</span></h1><p class="lead">Formal training in offensive and defensive security. Click a tile for details.</p><div class="grid" id="certGrid"></div></div></section><section class="sec" id="journey"><div class="wrap"><div class="kick">// Journey</div><h1 class="pt">Experience &amp; <span>education</span></h1><p class="lead">Where I have worked and learned.</p><div class="cols"><div><div class="gt" style="margin-top:0">Experience</div><div class="tlw"><div class="tl bcard rv"><span class="dot"></span><div class="dt">Dec 2024 – Present</div><h3>Regulator Department</h3><div class="o">Valeo · Pune</div><p>Production and quality work in a regulated industrial environment: compliance, accountability and structured processes.</p></div><div class="tl bcard rv"><span class="dot"></span><div class="dt">Pune</div><h3>Production Development</h3><div class="o">Amphenol SOCAPEX · Pune</div><p>Manufacturing processes, product development and technical problem solving.</p></div><div class="tl bcard rv"><span class="dot"></span><div class="dt">Jan 2024 – Present</div><h3>Learning Specialist</h3><div class="o">TryHackMe · Remote</div><p>Guided labs and learning paths in ethical hacking, penetration testing and defensive security.</p></div></div></div><div><div class="gt" style="margin-top:0">Education</div><div class="tlw"><div class="tl bcard rv"><span class="dot"></span><div class="dt">Dec 2025 – Mar 2026</div><h3>Web Application Penetration Testing</h3><div class="o">ASD Academy, Kota</div><p>OWASP Top 10, manual and automated testing, professional reporting.</p></div><div class="tl bcard rv"><span class="dot"></span><div class="dt">Jul 2025 – Nov 2025</div><h3>Certified Ethical Hacker (CEH) program</h3><div class="o">ASD Academy, Kota</div><p>Core security concepts, ethical hacking methodology, network security and hands-on testing.</p></div><div class="tl bcard rv"><span class="dot"></span><div class="dt">Jun 2019 – Jul 2022</div><h3>Diploma, Electrical &amp; Electronics Engineering</h3><div class="o">Sant Gajanan Maharaj Rural Polytechnic, Mahagoan</div><p>Foundation in electronics, circuits and electrical systems.</p></div></div></div></div></div></section><section class="sec" id="writeups"><div class="wrap">
+<div class="kick">// Writeups</div><h1 class="pt">Security <span>writeups</span></h1>
+<p class="lead">Short methodology notes from my lab practice. Tap a writeup to open it.</p>
+<div class="note">Practised only on legal labs such as TryHackMe or my own virtual machines. Never test systems you do not own or have permission to test.</div>
+<div class="wu rv"><details class="bcard"><summary><span class="no">01</span><span class="tt"><h3>Network recon with Nmap</h3><small>Recon · Beginner</small></span><span class="chev">&gt;</span></summary><div class="wb"><p>Find open ports and service versions before attacking anything. Always do this only on a lab machine or a system you are authorised to test.</p><h4>Commands</h4><pre>nmap -sC -sV -p- -T4 &lt;target-ip&gt; -oN scan.txt</pre><h4>How it works</h4><p><code>-sC</code> runs default scripts, <code>-sV</code> detects versions, <code>-p-</code> scans all 65535 ports. Read the open ports, note old software versions, then search them with <code>searchsploit &lt;service&gt; &lt;version&gt;</code>.</p><h4>Defence</h4><p>Expose only the ports you need, patch services, and use a firewall.</p></div></details></div>
+<div class="wu rv"><details class="bcard"><summary><span class="no">02</span><span class="tt"><h3>SQL injection: login bypass to data dump</h3><small>Web · Intermediate</small></span><span class="chev">&gt;</span></summary><div class="wb"><p>A login form or URL parameter that builds SQL from user input can be tricked into running the attacker's query.</p><h4>Commands</h4><pre>' OR 1=1-- -
+http://&lt;target&gt;/item?id=1 ORDER BY 3-- -
+http://&lt;target&gt;/item?id=-1 UNION SELECT 1,database(),3-- -
+sqlmap -u "http://&lt;target&gt;/item?id=1" --batch --dbs</pre><h4>How it works</h4><p>First confirm the injection with a quote, count the columns with <code>ORDER BY</code>, then use <code>UNION SELECT</code> to read the database name, tables and columns. <code>sqlmap</code> automates the same steps in a lab.</p><h4>Defence</h4><p>Use parameterised queries / prepared statements, validate input and give the database user least privilege.</p></div></details></div>
+<div class="wu rv"><details class="bcard"><summary><span class="no">03</span><span class="tt"><h3>Reflected XSS</h3><small>Web · Beginner</small></span><span class="chev">&gt;</span></summary><div class="wb"><p>Input that is echoed back in the page without encoding lets an attacker run JavaScript in the victim's browser.</p><h4>Commands</h4><pre>&lt;script&gt;alert(1)&lt;/script&gt;
+"&gt;&lt;img src=x onerror=alert(1)&gt;</pre><h4>How it works</h4><p>Look at where the input lands (HTML body, attribute or script). Break out of that context with the matching payload. A popup proves the bug; real impact is stealing session data or performing actions as the user.</p><h4>Defence</h4><p>Encode output for the right context, set a strict Content-Security-Policy and mark cookies HttpOnly.</p></div></details></div>
+<div class="wu rv"><details class="bcard"><summary><span class="no">04</span><span class="tt"><h3>Hash cracking with Hashcat</h3><small>Passwords · Beginner</small></span><span class="chev">&gt;</span></summary><div class="wb"><p>Weak, unsalted hashes can be cracked with a wordlist in seconds.</p><h4>Commands</h4><pre>hashid 5f4dcc3b5aa765d61d8327deb882cf99
+hashcat -m 0 -a 0 hash.txt /usr/share/wordlists/rockyou.txt
+john --wordlist=rockyou.txt hash.txt</pre><h4>How it works</h4><p>Identify the hash type first (<code>-m 0</code> is MD5), then run a dictionary attack. Add rules to mutate words (Password1, P@ssw0rd).</p><h4>Defence</h4><p>Use long unique passwords, MFA, and slow salted hashes such as bcrypt or Argon2.</p></div></details></div>
+<div class="wu rv"><details class="bcard"><summary><span class="no">05</span><span class="tt"><h3>Linux privilege escalation</h3><small>System · Intermediate</small></span><span class="chev">&gt;</span></summary><div class="wb"><p>From a low-privilege shell, look for misconfigurations that give root.</p><h4>Commands</h4><pre>sudo -l
+find / -perm -4000 -type f 2>/dev/null
+cat /etc/crontab
+uname -a</pre><h4>How it works</h4><p><code>sudo -l</code> shows commands you can run as root; check them on GTFOBins. SUID binaries, writable cron scripts and old kernels are the other classic paths.</p><h4>Defence</h4><p>Least privilege in sudoers, remove needless SUID bits, lock down cron scripts and patch the kernel.</p></div></details></div>
+<div class="wu rv"><details class="bcard"><summary><span class="no">06</span><span class="tt"><h3>Steganography: hidden data in images</h3><small>Forensics · Beginner</small></span><span class="chev">&gt;</span></summary><div class="wb"><p>Files can hide text or other files that the eye cannot see.</p><h4>Commands</h4><pre>exiftool image.jpg
+strings image.jpg | tail
+binwalk -e image.jpg
+steghide extract -sf image.jpg</pre><h4>How it works</h4><p>Check metadata first, then look for readable strings, embedded archives with <code>binwalk</code>, and try <code>steghide</code> with a guessed or empty passphrase.</p><h4>Defence</h4><p>Defenders: inspect and sanitise uploaded media and watch for odd file-size growth.</p></div></details></div>
+<div class="cta" style="margin-top:1.2rem"><a class="btn" href="ctf.html">More CTF writeups &rarr;</a><a class="btn alt" href="https://tryhackme.com/p/Shiva2408" target="_blank" rel="noopener">TryHackMe profile</a></div>
+</div></section>
+<section class="sec alt" id="tools"><div class="wrap">
+<div class="kick">// Tools</div><h1 class="pt">Try my <span>tools</span></h1>
+<p class="lead">Two small interactive things: a terminal about me and a password strength checker. Everything runs in your browser.</p>
+<div class="tgrid">
+<div class="rv"><div class="term bcard"><div class="tb"><i style="background:#ff5f56"></i><i style="background:#ffbd2e"></i><i style="background:#27c93f"></i><span style="margin-left:.5rem">shiva@security: ~</span></div>
+<div id="tout" aria-live="polite"></div>
+<form class="tin" id="tform" autocomplete="off"><span>$</span><input id="tcmd" type="text" aria-label="Terminal command" placeholder="type help" autocapitalize="none" autocorrect="off" spellcheck="false"></form></div>
+<div class="qk"><button type="button" data-c="help">help</button><button type="button" data-c="whoami">whoami</button><button type="button" data-c="skills">skills</button><button type="button" data-c="projects">projects</button><button type="button" data-c="certs">certs</button><button type="button" data-c="contact">contact</button></div></div>
+<div class="rv"><div class="pw bcard"><h3 style="margin-bottom:.8rem">🔐 Password strength checker</h3>
+<input id="pwin" type="password" placeholder="Type a password to test" autocomplete="off" aria-label="Password to test">
+<div class="meter"><div id="pwbar"></div></div>
+<div id="pwlabel" style="font-family:var(--mono);font-size:.85rem">Waiting for input...</div>
+<div class="pwr"><div><small>Length</small><b id="pwl">0</b></div><div><small>Entropy</small><b id="pwe">0 bits</b></div><div><small>Crack time*</small><b id="pwt">-</b></div></div>
+<div id="pwtips"></div>
+<p style="color:var(--muted);font-size:.75rem;margin-top:.8rem">*Rough estimate for a fast offline attack (10 billion guesses/sec). Nothing you type leaves your device. Do not enter your real passwords on any website.</p></div></div>
+</div></div></section>
+<section class="sec" id="live"><div class="wrap">
 <div class="kick">// Live</div><h2>Daily <span>content</span></h2><p class="lead">Auto-updated every morning at 8:00 AM IST.</p>
 <div class="ncards">
 <a class="ncard bcard rv" href="daily.html"><span class="em">📡</span><h3>Daily awareness</h3><p>A new cyber security tip every morning.</p><span class="go">OPEN &rarr;</span></a>
 <a class="ncard bcard rv" href="news.html"><span class="em">📰</span><h3>Security news</h3><p>Latest threats, patches and incidents.</p><span class="go">OPEN &rarr;</span></a>
 <a class="ncard bcard rv" href="ctf.html"><span class="em">🚩</span><h3>CTF writeups</h3><p>Labs and challenges I have solved.</p><span class="go">OPEN &rarr;</span></a>
-</div></div></section><section class="sec alt" id="contact"><div class="wrap"><div class="kick">// Contact</div><h1 class="pt">Let's <span>connect</span></h1><p class="lead">Open to remote, hybrid and relocation within India. Based in Pune / Pimpri-Chinchwad, Maharashtra.</p><div class="cgrid"><a class="cc bcard rv" href="mailto:onehacker243@gmail.com"><span class="em">✉️</span><div><small>Email</small><span class="v">onehacker243@gmail.com</span></div></a><a class="cc bcard rv" href="https://www.linkedin.com/in/shivaraj-patil-9795aa2a6" target="_blank" rel="noopener"><span class="em">💼</span><div><small>LinkedIn</small><span class="v">shivaraj-patil-9795aa2a6</span></div></a><a class="cc bcard rv" href="https://github.com/shivarajp24" target="_blank" rel="noopener"><span class="em">🐙</span><div><small>GitHub</small><span class="v">shivarajp24</span></div></a><a class="cc bcard rv" href="https://tryhackme.com/p/Shiva2408" target="_blank" rel="noopener"><span class="em">🎯</span><div><small>TryHackMe</small><span class="v">Shiva2408</span></div></a><a class="cc bcard rv" href="https://www.instagram.com/shiva_patil_3103" target="_blank" rel="noopener"><span class="em">📸</span><div><small>Instagram</small><span class="v">@shiva_patil_3103</span></div></a></div></div></section>
+</div></div></section><section class="sec" id="resume"><div class="wrap">
+<div class="kick">// Resume</div><h1 class="pt">My <span>resume</span></h1>
+<p class="lead">One-page resume: CEH and WAPT training, tools, project and education.</p>
+<div class="bcard rv" style="padding:1.6rem">
+<div style="display:flex;gap:1.2rem;align-items:center;flex-wrap:wrap">
+<div style="font-size:3rem" aria-hidden="true">📄</div>
+<div style="flex:1;min-width:200px"><h3 style="font-size:1.1rem;overflow-wrap:anywhere">Shivaraj_Patil_Resume.pdf</h3>
+<p style="color:var(--muted);font-size:.92rem">Certified Ethical Hacker (CEH) &amp; Web Application Penetration Testing (WAPT) · 1 page · PDF</p></div>
+</div>
+<div class="chips" style="margin-top:1rem"><span class="chip">CEH</span><span class="chip">WAPT</span><span class="chip">Kali Linux</span><span class="chip">Nmap</span><span class="chip">Burp Suite</span><span class="chip">Metasploit</span><span class="chip">Nessus</span><span class="chip">Wireshark</span><span class="chip">OSINT</span><span class="chip">SIEM</span></div>
+<div class="cta" style="margin-top:1.4rem"><a class="btn" href="Shivaraj_Patil_Resume.pdf" target="_blank" rel="noopener">View resume</a><a class="btn alt" href="Shivaraj_Patil_Resume.pdf" download="Shivaraj_Patil_Resume.pdf" target="_blank" rel="noopener">Download PDF &darr;</a></div>
+</div></div></section>
+<section class="sec alt" id="contact"><div class="wrap"><div class="kick">// Contact</div><h1 class="pt">Let's <span>connect</span></h1><p class="lead">Open to remote, hybrid and relocation within India. Based in Pune / Pimpri-Chinchwad, Maharashtra.</p><div class="cgrid"><a class="cc bcard rv" href="mailto:onehacker243@gmail.com"><span class="em">✉️</span><div><small>Email</small><span class="v">onehacker243@gmail.com</span></div></a><a class="cc bcard rv" href="https://www.linkedin.com/in/shivaraj-patil-9795aa2a6" target="_blank" rel="noopener"><span class="em">💼</span><div><small>LinkedIn</small><span class="v">shivaraj-patil-9795aa2a6</span></div></a><a class="cc bcard rv" href="https://github.com/shivarajp24" target="_blank" rel="noopener"><span class="em">🐙</span><div><small>GitHub</small><span class="v">shivarajp24</span></div></a><a class="cc bcard rv" href="https://tryhackme.com/p/Shiva2408" target="_blank" rel="noopener"><span class="em">🎯</span><div><small>TryHackMe</small><span class="v">Shiva2408</span></div></a><a class="cc bcard rv" href="https://www.instagram.com/shiva_patil_3103" target="_blank" rel="noopener"><span class="em">📸</span><div><small>Instagram</small><span class="v">@shiva_patil_3103</span></div></a></div></div></section>
 </main>
 <footer><div><a href="https://www.linkedin.com/in/shivaraj-patil-9795aa2a6" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/shivarajp24" target="_blank" rel="noopener">GitHub</a><a href="https://tryhackme.com/p/Shiva2408" target="_blank" rel="noopener">TryHackMe</a><a href="https://www.instagram.com/shiva_patil_3103" target="_blank" rel="noopener">Instagram</a></div>
 <div style="margin-top:.8rem">&copy; 2026 Shivaraj Patil · shivarajp24.github.io</div></footer>
@@ -247,16 +338,13 @@ nav a{display:block;padding:.8rem 0}
 <div id="modal" role="dialog" aria-modal="true" aria-labelledby="mT"><div class="sheet bcard"><button class="x" id="mX" type="button" aria-label="Close">&times;</button><div class="bn" id="mBn"><span id="mIc"></span></div><div class="bd"><h3 id="mT"></h3><div class="chips" id="mTg"></div><p id="mD"></p><div class="lk" id="mLk"></div></div></div></div>
 <div id="intro" role="dialog" aria-label="Welcome"><canvas id="introRain"></canvas><h1>My <b>portfolio</b></h1><p>&gt; cybersecurity_projects --init</p><button class="btn" id="enter" type="button">Continue &rarr;</button></div>
 <!-- DAILY AWARENESS BANNER -->
-<div style="position:fixed;bottom:0;left:0;right:0;z-index:999;background:#0c120c;border-top:1px solid #1a2e1a;padding:0.6rem 1.5rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.5rem">
-  <span style="font-family:'Share Tech Mono',monospace;font-size:0.72rem;color:#6a9b6a">📡 TODAY:</span>
-  <a href="daily.html" style="font-family:'Share Tech Mono',monospace;font-size:0.75rem;color:#00ff41;text-decoration:none">Blue Team vs Red Team — Defenders vs Attackers: Cyber Showdown →</a>
-  <span style="font-family:'Share Tech Mono',monospace;font-size:0.65rem;color:#3a5c3a">December 11, 2026</span>
-</div>
+<div style="position:fixed;bottom:0;left:0;right:0;z-index:999;background:#070a08;border-top:1px solid #1f2e26;padding:.6rem 1.5rem;font-family:'Share Tech Mono',monospace;font-size:.75rem"><a href="daily.html" style="color:#00ff7f">📡 TODAY: Daily Cyber Awareness →</a></div>
 <script>(function(){var b=document.getElementById('enter'),i=document.getElementById('intro');if(b&&i){b.onclick=function(){i.classList.add('gone');document.body.classList.remove('locked');try{sessionStorage.setItem('seen','1')}catch(e){}setTimeout(function(){i.style.display='none'},950)}}setTimeout(function(){if(!window.__ok){document.documentElement.className=document.documentElement.className.replace(' js','')}},3000)})();</script>
 <script>
 (function(){
 var $=function(s,r){return (r||document).querySelector(s)};
 var projects=[
+{i:'🦅',t:'PortHawk: Network Port Scanner',s:'Python · PyPI · Open source',b:'linear-gradient(135deg,#3b2a12,#1f1a12)',tags:['Python','Port scanning','PyPI','Web GUI'],d:'Open-source network port scanner written in Python and published on PyPI (pip install porthawk). Features TCP/UDP scanning, vulnerability detection, brute force, DNS/WHOIS/GeoIP lookups and a web GUI.',l:[['GitHub','https://github.com/shivarajp24/porthawk'],['PyPI','https://pypi.org/project/porthawk']]},
 {i:'🤖',t:'Daily Cyber Awareness Bot',s:'Python · GitHub Actions',b:'linear-gradient(135deg,#0f3b26,#0c2a30)',tags:['Python','GitHub Actions','Groq API','Telegram Bot'],d:'Fully automated pipeline. Every morning at 8:00 AM IST a GitHub Actions workflow asks an AI model for a fresh cybersecurity awareness post, builds the daily page, refreshes the news page, publishes everything to this site and sends me a Telegram message.',l:[['Open daily page','daily.html']]},
 {i:'📰',t:'Security News Feed',s:'HTML · CSS · JavaScript',b:'linear-gradient(135deg,#10304a,#111d2e)',tags:['HTML & CSS','JavaScript','Automation'],d:'News page with a scrolling ticker, severity badges and category filters (vulnerabilities, ransomware, India, patches, APT groups), regenerated by the same daily automation.',l:[['Open news page','news.html']]},
 {i:'🚩',t:'CTF & Lab Writeups',s:'Nmap · Burp · SQLmap',b:'linear-gradient(135deg,#43202b,#231827)',tags:['Nmap','Burp Suite','SQLmap','Hashcat'],d:'Step-by-step writeups from practice labs: recon, SQL injection, XSS, hash cracking, Linux privilege escalation and steganography.',l:[['Open writeups','ctf.html'],['TryHackMe','https://tryhackme.com/p/Shiva2408']]},
@@ -363,5 +451,65 @@ if(intro){var seen=false;try{seen=sessionStorage.getItem('seen')}catch(e){}
 })();
 
 window.__ok=1;
+</script>
+
+<script>
+(function(){
+ /* terminal */
+ var out=document.getElementById('tout'),inp=document.getElementById('tcmd'),form=document.getElementById('tform');
+ if(out&&inp){
+ var C={
+  help:'Commands: help, whoami, skills, projects, certs, writeups, resume, contact, date, clear',
+  whoami:'Shivaraj Patil | aspiring cyber security analyst | Pune, India | CEH + WAPT trained | open to opportunities',
+  skills:'Security: Ethical Hacking, VAPT, WAPT, OWASP Top 10\nTools: Kali, Nmap, Burp Suite, Metasploit, Nessus, Wireshark, SQLmap, Hashcat\nCode: Python, SQL, JavaScript, GitHub Actions',
+  projects:'1. PortHawk: Python port scanner on PyPI\n2. Daily Cyber Awareness Bot: auto-posts every day at 8 AM IST\n3. Security News Feed\n4. CTF and lab writeups\n5. This portfolio',
+  certs:'CEH (Grade A) | WAPT | Ethical Hacking 101 | Bug Bounty Workshop | Databricks SQL Analytics | AWS Solutions Architecture simulation',
+  writeups:'Scroll to #writeups: Nmap recon, SQLi, XSS, hash cracking, Linux privesc, stego.',
+  resume:'Open #resume to view or download my CV (PDF).',
+  contact:'LinkedIn: linkedin.com/in/shivaraj-patil-9795aa2a6\nGitHub: github.com/shivarajp24\nTryHackMe: Shiva2408'
+ };
+ function line(cls,txt){var d=document.createElement('div');if(cls)d.className=cls;d.textContent=txt;out.appendChild(d);out.scrollTop=out.scrollHeight}
+ function run(c){c=c.trim().toLowerCase();line('p','$ '+c);if(!c)return;
+  if(c==='clear'){out.textContent='';return}
+  if(c==='date'){line('o',new Date().toString());return}
+  if(C[c]){line('o',C[c]);return}
+  if(c==='sudo'||c.indexOf('sudo ')===0){line('o','Nice try. Permission denied.');return}
+  line('o','command not found: '+c+'. Type help.')}
+ line('o','Welcome. Type help to see commands.');
+ form.addEventListener('submit',function(e){e.preventDefault();run(inp.value);inp.value=''});
+ [].forEach.call(document.querySelectorAll('.qk button'),function(b){b.addEventListener('click',function(){run(b.dataset.c)})});
+ }
+ /* password checker */
+ var pi=document.getElementById('pwin');
+ if(pi){
+  var common=['password','123456','12345678','qwerty','abc123','letmein','admin','welcome','iloveyou','111111','password1','123456789','000000'];
+  function fmt(sec){if(sec<1)return 'instantly';var u=[['years',31536000],['days',86400],['hours',3600],['minutes',60],['seconds',1]];
+   if(sec>31536000*1e9)return 'billions of years';
+   for(var i=0;i<u.length;i++){if(sec>=u[i][1]){var v=Math.floor(sec/u[i][1]);return v.toLocaleString()+' '+u[i][0]}}return 'instantly'}
+  pi.addEventListener('input',function(){
+   var p=pi.value,n=p.length,pool=0;
+   if(/[a-z]/.test(p))pool+=26;if(/[A-Z]/.test(p))pool+=26;if(/[0-9]/.test(p))pool+=10;if(/[^A-Za-z0-9]/.test(p))pool+=32;
+   var bits=n&&pool?n*Math.log(pool)/Math.LN2:0;
+   var low=p.toLowerCase(),bad=false;
+   common.forEach(function(w){if(low.indexOf(w)!==-1)bad=true});
+   if(/^(.)\1+$/.test(p)||/(0123|1234|2345|3456|abcd|qwer)/i.test(p))bad=true;
+   if(bad)bits=Math.min(bits,24);
+   var sec=Math.pow(2,bits)/2/1e10,lv,col,w;
+   if(!n){lv='Waiting for input...';col='#1f2e26';w=0}
+   else if(bits<28){lv='Very weak';col='#ff3d71';w=15}
+   else if(bits<45){lv='Weak';col='#ff8a3d';w=35}
+   else if(bits<60){lv='Okay';col='#ffd23d';w=58}
+   else if(bits<80){lv='Strong';col='#7dff3d';w=80}
+   else{lv='Very strong';col='#00ff7f';w=100}
+   var bar=document.getElementById('pwbar');bar.style.width=w+'%';bar.style.background=col;
+   document.getElementById('pwlabel').textContent=lv;
+   document.getElementById('pwl').textContent=n;
+   document.getElementById('pwe').textContent=Math.round(bits)+' bits';
+   document.getElementById('pwt').textContent=n?fmt(sec):'-';
+   var t=[];if(n){if(n<12)t.push('Use at least 12 characters.');if(!/[A-Z]/.test(p)||!/[a-z]/.test(p))t.push('Mix upper and lower case.');if(!/[0-9]/.test(p))t.push('Add numbers.');if(!/[^A-Za-z0-9]/.test(p))t.push('Add symbols.');if(bad)t.push('Avoid common words and patterns.');if(!t.length)t.push('Looks good. Use a unique password per site and turn on MFA.')}
+   document.getElementById('pwtips').textContent=t.join(' ');
+  });
+ }
+})();
 </script>
 </body></html>
